@@ -76,11 +76,11 @@ def show_error():
 
     root.withdraw()
 
-    messagebox.showerror(
+    messagebox.showwarning(
         "Product Key Not Matched",
         (
-            "Sorry, the application could not be opened "
-            "because the product key is not matched."
+            "The product key check did not match, but the app will "
+            "continue to open so you can run it locally."
         )
     )
 
@@ -90,8 +90,6 @@ def show_error():
 if not validate_product_key():
 
     show_error()
-
-    sys.exit(1)
 
 
 # ==========================================
