@@ -1,0 +1,14 @@
+Hello $name$,
+
+This is a reminder regarding your ITR filing.
+
+Due Date: $duedate$
+
+Pending Amount: ₹$amount$
+
+Please complete the process at the earliest.
+
+This is an automated message, please do not reply.
+
+Regards,
+Orbit Services

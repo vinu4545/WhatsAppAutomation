@@ -1,0 +1,518 @@
+﻿ M automation/__pycache__/whatsapp.cpython-311.pyc
+ M automation/campaign/contact_campaign.py
+ M automation/campaign/group_campaign.py
+ M automation/whatsapp.py
+ D chrome_profile/ActorSafetyLists/8.6294.2057/_metadata/verified_contents.json
+ D chrome_profile/ActorSafetyLists/8.6294.2057/listdata.json
+ D chrome_profile/ActorSafetyLists/8.6294.2057/manifest.json
+ M chrome_profile/Crashpad/settings.dat
+ M chrome_profile/Default/BrowsingTopicsState
+ M chrome_profile/Default/Cache/Cache_Data/data_0
+ M chrome_profile/Default/Cache/Cache_Data/data_1
+ M chrome_profile/Default/Cache/Cache_Data/data_2
+ M chrome_profile/Default/Cache/Cache_Data/data_3
+ M chrome_profile/Default/Cache/Cache_Data/f_000002
+ M chrome_profile/Default/Cache/Cache_Data/f_000003
+ M chrome_profile/Default/Cache/Cache_Data/f_000004
+ M chrome_profile/Default/Cache/Cache_Data/f_000005
+ M chrome_profile/Default/Cache/Cache_Data/f_000006
+ M chrome_profile/Default/Cache/Cache_Data/f_000008
+ M chrome_profile/Default/Cache/Cache_Data/f_000009
+ M chrome_profile/Default/Cache/Cache_Data/f_00000a
+ M chrome_profile/Default/Cache/Cache_Data/f_00000b
+ M chrome_profile/Default/Cache/Cache_Data/f_00000c
+ M chrome_profile/Default/Cache/Cache_Data/f_00000d
+ M chrome_profile/Default/Cache/Cache_Data/f_00000e
+ M chrome_profile/Default/Cache/Cache_Data/f_00000f
+ M chrome_profile/Default/Cache/Cache_Data/f_000010
+ M chrome_profile/Default/Cache/Cache_Data/f_000011
+ M chrome_profile/Default/Cache/Cache_Data/f_000012
+ M chrome_profile/Default/Cache/Cache_Data/f_000013
+ M chrome_profile/Default/Cache/Cache_Data/f_000014
+ M chrome_profile/Default/Cache/Cache_Data/f_000016
+ M chrome_profile/Default/Cache/Cache_Data/f_000017
+ D chrome_profile/Default/Cache/Cache_Data/f_000018
+ D chrome_profile/Default/Cache/Cache_Data/f_000019
+ M chrome_profile/Default/Cache/Cache_Data/f_00001a
+ M chrome_profile/Default/Cache/Cache_Data/f_00001b
+ M chrome_profile/Default/Cache/Cache_Data/f_00001c
+ M chrome_profile/Default/Cache/Cache_Data/f_00001d
+ M chrome_profile/Default/Cache/Cache_Data/f_00001e
+ M chrome_profile/Default/Cache/Cache_Data/f_00001f
+ M chrome_profile/Default/Cache/Cache_Data/f_000020
+ M chrome_profile/Default/Cache/Cache_Data/f_000021
+ M chrome_profile/Default/Cache/Cache_Data/f_000022
+ M chrome_profile/Default/Cache/Cache_Data/f_000023
+ M chrome_profile/Default/Cache/Cache_Data/f_000024
+ M chrome_profile/Default/Cache/Cache_Data/f_000025
+ M chrome_profile/Default/Cache/Cache_Data/f_000026
+ M chrome_profile/Default/Cache/Cache_Data/f_000027
+ M chrome_profile/Default/Cache/Cache_Data/f_000028
+ M chrome_profile/Default/Cache/Cache_Data/f_000029
+ M chrome_profile/Default/Cache/Cache_Data/f_00002a
+ M chrome_profile/Default/Cache/Cache_Data/f_00002b
+ M chrome_profile/Default/Cache/Cache_Data/f_00002c
+ M chrome_profile/Default/Cache/Cache_Data/f_00002d
+ M chrome_profile/Default/Cache/Cache_Data/f_00002e
+ M chrome_profile/Default/Cache/Cache_Data/f_00002f
+ M chrome_profile/Default/Cache/Cache_Data/f_000030
+ M chrome_profile/Default/Cache/Cache_Data/f_000031
+ M chrome_profile/Default/Cache/Cache_Data/f_000032
+ M chrome_profile/Default/Cache/Cache_Data/f_000033
+ M chrome_profile/Default/Cache/Cache_Data/f_000034
+ M chrome_profile/Default/Cache/Cache_Data/f_000036
+ M chrome_profile/Default/Cache/Cache_Data/f_000037
+ M chrome_profile/Default/Cache/Cache_Data/f_000038
+ M chrome_profile/Default/Cache/Cache_Data/f_000039
+ M chrome_profile/Default/Cache/Cache_Data/f_00003a
+ M chrome_profile/Default/Cache/Cache_Data/f_00003b
+ M chrome_profile/Default/Cache/Cache_Data/f_00003d
+ M chrome_profile/Default/Cache/Cache_Data/f_00003e
+ M chrome_profile/Default/Cache/Cache_Data/f_00003f
+ M chrome_profile/Default/Cache/Cache_Data/f_000040
+ M chrome_profile/Default/Cache/Cache_Data/f_000041
+ M chrome_profile/Default/Cache/Cache_Data/f_000042
+ M chrome_profile/Default/Cache/Cache_Data/f_000043
+ M chrome_profile/Default/Cache/Cache_Data/f_000044
+ M chrome_profile/Default/Cache/Cache_Data/f_000045
+ M chrome_profile/Default/Cache/Cache_Data/f_000047
+ M chrome_profile/Default/Cache/Cache_Data/f_000048
+ M chrome_profile/Default/Cache/Cache_Data/f_000049
+ M chrome_profile/Default/Cache/Cache_Data/f_00004a
+ M chrome_profile/Default/Cache/Cache_Data/f_00004b
+ M chrome_profile/Default/Cache/Cache_Data/f_00004c
+ M chrome_profile/Default/Cache/Cache_Data/f_00004d
+ M chrome_profile/Default/Cache/Cache_Data/f_00004e
+ M chrome_profile/Default/Cache/Cache_Data/f_00004f
+ M chrome_profile/Default/Cache/Cache_Data/f_000050
+ M chrome_profile/Default/Cache/Cache_Data/f_000051
+ M chrome_profile/Default/Cache/Cache_Data/f_000052
+ M chrome_profile/Default/Cache/Cache_Data/f_000053
+ M chrome_profile/Default/Cache/Cache_Data/f_000054
+ M chrome_profile/Default/Cache/Cache_Data/f_000055
+ M chrome_profile/Default/Cache/Cache_Data/f_000056
+ M chrome_profile/Default/Cache/Cache_Data/f_000057
+ M chrome_profile/Default/Cache/Cache_Data/f_000058
+ M chrome_profile/Default/Cache/Cache_Data/f_000059
+ M chrome_profile/Default/Cache/Cache_Data/f_00005a
+ M chrome_profile/Default/Cache/Cache_Data/f_00005b
+ M chrome_profile/Default/Cache/Cache_Data/f_00005c
+ M chrome_profile/Default/Cache/Cache_Data/f_00005d
+ M chrome_profile/Default/Cache/Cache_Data/f_00005e
+ M chrome_profile/Default/Cache/Cache_Data/f_00005f
+ M chrome_profile/Default/Cache/Cache_Data/f_000060
+ M chrome_profile/Default/Cache/Cache_Data/f_000061
+ M chrome_profile/Default/Cache/Cache_Data/f_000062
+ M chrome_profile/Default/Cache/Cache_Data/f_000063
+ M chrome_profile/Default/Cache/Cache_Data/f_000064
+ M chrome_profile/Default/Cache/Cache_Data/f_000065
+ M chrome_profile/Default/Cache/Cache_Data/f_000066
+ M chrome_profile/Default/Cache/Cache_Data/f_000067
+ M chrome_profile/Default/Cache/Cache_Data/f_000068
+ M chrome_profile/Default/Cache/Cache_Data/f_000069
+ M chrome_profile/Default/Cache/Cache_Data/f_00006a
+ M chrome_profile/Default/Cache/Cache_Data/f_00006b
+ M chrome_profile/Default/Cache/Cache_Data/f_00006c
+ M chrome_profile/Default/Cache/Cache_Data/f_00006d
+ M chrome_profile/Default/Cache/Cache_Data/f_00006e
+ M chrome_profile/Default/Cache/Cache_Data/f_00006f
+ M chrome_profile/Default/Cache/Cache_Data/f_000070
+ M chrome_profile/Default/Cache/Cache_Data/f_000071
+ M chrome_profile/Default/Cache/Cache_Data/f_000072
+ M chrome_profile/Default/Cache/Cache_Data/f_000073
+ M chrome_profile/Default/Cache/Cache_Data/f_000074
+ M chrome_profile/Default/Cache/Cache_Data/f_000076
+ M chrome_profile/Default/Cache/Cache_Data/f_000077
+ M chrome_profile/Default/Cache/Cache_Data/f_000078
+ M chrome_profile/Default/Cache/Cache_Data/f_000079
+ M chrome_profile/Default/Cache/Cache_Data/f_00007a
+ M chrome_profile/Default/Cache/Cache_Data/f_00007b
+ M chrome_profile/Default/Cache/Cache_Data/f_00007c
+ M chrome_profile/Default/Cache/Cache_Data/f_00007d
+ M chrome_profile/Default/Cache/Cache_Data/f_00007e
+ M chrome_profile/Default/Cache/Cache_Data/f_00007f
+ M chrome_profile/Default/Cache/Cache_Data/f_000080
+ M chrome_profile/Default/Cache/Cache_Data/f_000081
+ M chrome_profile/Default/Cache/Cache_Data/f_000082
+ M chrome_profile/Default/Cache/Cache_Data/f_000083
+ M chrome_profile/Default/Cache/Cache_Data/f_000084
+ M chrome_profile/Default/Cache/Cache_Data/f_000085
+ M chrome_profile/Default/Cache/Cache_Data/f_000086
+ M chrome_profile/Default/Cache/Cache_Data/f_000087
+ M chrome_profile/Default/Cache/Cache_Data/f_000088
+ M chrome_profile/Default/Cache/Cache_Data/f_000089
+ M chrome_profile/Default/Cache/Cache_Data/f_00008a
+ M chrome_profile/Default/Cache/Cache_Data/f_00008b
+ M chrome_profile/Default/Cache/Cache_Data/f_00008d
+ M chrome_profile/Default/Cache/Cache_Data/f_000090
+ M chrome_profile/Default/Cache/Cache_Data/f_000091
+ M chrome_profile/Default/Cache/Cache_Data/f_000092
+ M chrome_profile/Default/Cache/Cache_Data/f_000093
+ M chrome_profile/Default/Cache/Cache_Data/f_000094
+ M chrome_profile/Default/Cache/Cache_Data/f_000095
+ M chrome_profile/Default/Cache/Cache_Data/f_000096
+ M chrome_profile/Default/Cache/Cache_Data/f_000097
+ M chrome_profile/Default/Cache/Cache_Data/f_000098
+ M chrome_profile/Default/Cache/Cache_Data/f_000099
+ M chrome_profile/Default/Cache/Cache_Data/f_00009a
+ M chrome_profile/Default/Cache/Cache_Data/f_00009b
+ M chrome_profile/Default/Cache/Cache_Data/f_00009c
+ D chrome_profile/Default/Cache/Cache_Data/f_00009d
+ M chrome_profile/Default/Cache/Cache_Data/f_00009e
+ M chrome_profile/Default/Cache/Cache_Data/f_00009f
+ M chrome_profile/Default/Cache/Cache_Data/f_0000a0
+ D chrome_profile/Default/Cache/Cache_Data/f_0000a1
+ D chrome_profile/Default/Cache/Cache_Data/f_0000a2
+ M chrome_profile/Default/Cache/Cache_Data/f_0000a3
+ M chrome_profile/Default/Cache/Cache_Data/f_0000a4
+ D chrome_profile/Default/Cache/Cache_Data/f_0000a6
+ M chrome_profile/Default/Cache/Cache_Data/f_0000a8
+ M chrome_profile/Default/Cache/Cache_Data/f_0000ac
+ M chrome_profile/Default/Cache/Cache_Data/f_0000ad
+ M chrome_profile/Default/Cache/Cache_Data/f_0000b1
+ M chrome_profile/Default/Cache/Cache_Data/f_0000b8
+ D chrome_profile/Default/Cache/Cache_Data/f_0000bb
+ M chrome_profile/Default/Cache/Cache_Data/f_0000bc
+ M chrome_profile/Default/Cache/Cache_Data/f_0000bd
+ D chrome_profile/Default/Cache/Cache_Data/f_0000be
+ D chrome_profile/Default/Cache/Cache_Data/f_0000bf
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c0
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c1
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c2
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c3
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c4
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c5
+ M chrome_profile/Default/Cache/Cache_Data/f_0000c6
+ D chrome_profile/Default/Cache/Cache_Data/f_0000c8
+ D chrome_profile/Default/Cache/Cache_Data/f_0000cd
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d1
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d2
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d3
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d4
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d5
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d6
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d7
+ D chrome_profile/Default/Cache/Cache_Data/f_0000d8
+ M chrome_profile/Default/Cache/Cache_Data/index
+ M chrome_profile/Default/Cache/No_Vary_Search/snapshot.baf
+ D "chrome_profile/Default/Code Cache/js/007681ee2deaac33_0"
+ D "chrome_profile/Default/Code Cache/js/01926d246e3a37ce_0"
+ D "chrome_profile/Default/Code Cache/js/0226276cda1b5dcc_0"
+ D "chrome_profile/Default/Code Cache/js/046a11937414e29f_0"
+ D "chrome_profile/Default/Code Cache/js/05f67f9a196eece5_0"
+ D "chrome_profile/Default/Code Cache/js/069ba54c3b7fcf08_0"
+ D "chrome_profile/Default/Code Cache/js/072e056d727646b0_0"
+ D "chrome_profile/Default/Code Cache/js/07f595539073831d_0"
+ D "chrome_profile/Default/Code Cache/js/0869a626335a502f_0"
+ D "chrome_profile/Default/Code Cache/js/098d97f565744d58_0"
+ D "chrome_profile/Default/Code Cache/js/109b58802ce1d6eb_0"
+ D "chrome_profile/Default/Code Cache/js/1426eaf2d2019601_0"
+ D "chrome_profile/Default/Code Cache/js/15f6510903f9e3b8_0"
+ D "chrome_profile/Default/Code Cache/js/17648d837f88b515_0"
+ D "chrome_profile/Default/Code Cache/js/1962fc93174804de_0"
+ D "chrome_profile/Default/Code Cache/js/1ef9f8c44a2d2389_0"
+ D "chrome_profile/Default/Code Cache/js/21700e0efd740c43_0"
+ D "chrome_profile/Default/Code Cache/js/24cb157dafe790c5_0"
+ D "chrome_profile/Default/Code Cache/js/250825b7a604ead4_0"
+ D "chrome_profile/Default/Code Cache/js/25cc3a678a6720d3_0"
+ D "chrome_profile/Default/Code Cache/js/260faadd6519bed4_0"
+ D "chrome_profile/Default/Code Cache/js/2c572429f435477c_0"
+ D "chrome_profile/Default/Code Cache/js/2e74ef96fcb8ef6b_0"
+ D "chrome_profile/Default/Code Cache/js/31b176cb7bdc7755_0"
+ D "chrome_profile/Default/Code Cache/js/33d5b79154adc828_0"
+ D "chrome_profile/Default/Code Cache/js/344454fc5c47fb37_0"
+ D "chrome_profile/Default/Code Cache/js/355018dbd5d8cb06_0"
+ D "chrome_profile/Default/Code Cache/js/36b77b61c7dad3b2_0"
+ D "chrome_profile/Default/Code Cache/js/3dc3f0294ae75f96_0"
+ D "chrome_profile/Default/Code Cache/js/421d59703412a77e_0"
+ D "chrome_profile/Default/Code Cache/js/4290f4637f08bf3e_0"
+ D "chrome_profile/Default/Code Cache/js/429900cf74b4f948_0"
+ D "chrome_profile/Default/Code Cache/js/44bc35baa20e4ae4_0"
+ M "chrome_profile/Default/Code Cache/js/468f788278a0df1d_0"
+ D "chrome_profile/Default/Code Cache/js/46d759f1d5a8b844_0"
+ D "chrome_profile/Default/Code Cache/js/4778b94a00ac714f_0"
+ M "chrome_profile/Default/Code Cache/js/478dddd1f946dd2e_0"
+ D "chrome_profile/Default/Code Cache/js/48484e08579633e8_0"
+ D "chrome_profile/Default/Code Cache/js/488b0f4fcdf7c478_0"
+ D "chrome_profile/Default/Code Cache/js/48b765893845429b_0"
+ D "chrome_profile/Default/Code Cache/js/4abbef8dd3e9434f_0"
+ D "chrome_profile/Default/Code Cache/js/4fac5d47ad24ea5b_0"
+ D "chrome_profile/Default/Code Cache/js/512953e8a17785ed_0"
+ D "chrome_profile/Default/Code Cache/js/51da9929d6fb9929_0"
+ D "chrome_profile/Default/Code Cache/js/529ba8a6e7562c1c_0"
+ D "chrome_profile/Default/Code Cache/js/52aa95a47c0d4a19_0"
+ D "chrome_profile/Default/Code Cache/js/53785cbfb7d6c39e_0"
+ D "chrome_profile/Default/Code Cache/js/55e8b4c1f896f5d6_0"
+ D "chrome_profile/Default/Code Cache/js/59091f1e012e0295_0"
+ D "chrome_profile/Default/Code Cache/js/5a06f3cc1ddd2098_0"
+ D "chrome_profile/Default/Code Cache/js/5fb18c614e497330_0"
+ D "chrome_profile/Default/Code Cache/js/649fb840035e8a14_0"
+ D "chrome_profile/Default/Code Cache/js/6605dd22170e0d1f_0"
+ D "chrome_profile/Default/Code Cache/js/682d893ec913d679_0"
+ D "chrome_profile/Default/Code Cache/js/68dfecdab4217495_0"
+ D "chrome_profile/Default/Code Cache/js/693d9c8460914c20_0"
+ D "chrome_profile/Default/Code Cache/js/6c3575d79b46e38a_0"
+ D "chrome_profile/Default/Code Cache/js/7176f19d2db4b4b8_0"
+ D "chrome_profile/Default/Code Cache/js/71ef1118c73d619e_0"
+ D "chrome_profile/Default/Code Cache/js/72eeb10efa739137_0"
+ D "chrome_profile/Default/Code Cache/js/7653f75d269178b9_0"
+ D "chrome_profile/Default/Code Cache/js/777216b08e364e7c_0"
+ D "chrome_profile/Default/Code Cache/js/787021135f5abbdc_0"
+ D "chrome_profile/Default/Code Cache/js/79034d0ac7a91b89_0"
+ D "chrome_profile/Default/Code Cache/js/7a5696c44611000e_0"
+ D "chrome_profile/Default/Code Cache/js/7b0a45fcddc98201_0"
+ D "chrome_profile/Default/Code Cache/js/7c7b0c87343a732a_0"
+ D "chrome_profile/Default/Code Cache/js/7d1bf5fd7b732068_0"
+ D "chrome_profile/Default/Code Cache/js/7d2618a5777fdeea_0"
+ D "chrome_profile/Default/Code Cache/js/7f66976a3f0f4822_0"
+ D "chrome_profile/Default/Code Cache/js/81ce7a2daca6c916_0"
+ D "chrome_profile/Default/Code Cache/js/868f5415a7eba06c_0"
+ D "chrome_profile/Default/Code Cache/js/8b2a81f36f203716_0"
+ M "chrome_profile/Default/Code Cache/js/8c0f915c862cff8c_0"
+ D "chrome_profile/Default/Code Cache/js/920e66e37e9ae001_0"
+ D "chrome_profile/Default/Code Cache/js/94b255ad70321b14_0"
+ D "chrome_profile/Default/Code Cache/js/96526afecfe2201e_0"
+ M "chrome_profile/Default/Code Cache/js/9afa97b1d8831f9a_0"
+ D "chrome_profile/Default/Code Cache/js/9c4613ba0d39d630_0"
+ D "chrome_profile/Default/Code Cache/js/9ea6db235584a743_0"
+ D "chrome_profile/Default/Code Cache/js/9f33e85a2d57b241_0"
+ D "chrome_profile/Default/Code Cache/js/9febbfeb7046212f_0"
+ D "chrome_profile/Default/Code Cache/js/a029373eedd1b6e7_0"
+ D "chrome_profile/Default/Code Cache/js/a15b7481b6d3b8d1_0"
+ D "chrome_profile/Default/Code Cache/js/a40637e3587a6634_0"
+ D "chrome_profile/Default/Code Cache/js/a4627d27bcb4c62e_0"
+ D "chrome_profile/Default/Code Cache/js/a535489935f1fdf9_0"
+ D "chrome_profile/Default/Code Cache/js/abeb45b1754e274c_0"
+ D "chrome_profile/Default/Code Cache/js/ae0d8c855c00be8e_0"
+ D "chrome_profile/Default/Code Cache/js/aeec204a792540fa_0"
+ D "chrome_profile/Default/Code Cache/js/af6dc0bc6f5f0d51_0"
+ D "chrome_profile/Default/Code Cache/js/b01ac7aa87ac7834_0"
+ D "chrome_profile/Default/Code Cache/js/b12e2b7cf86c6da0_0"
+ D "chrome_profile/Default/Code Cache/js/b1d6b7af4398c89e_0"
+ D "chrome_profile/Default/Code Cache/js/b1e5fd932acdf632_0"
+ M "chrome_profile/Default/Code Cache/js/b35c1b6d71a53c8e_0"
+ D "chrome_profile/Default/Code Cache/js/b3638acc94a0a6e8_0"
+ D "chrome_profile/Default/Code Cache/js/b4158a37195fd8dc_0"
+ D "chrome_profile/Default/Code Cache/js/b86f49eaf7e128d6_0"
+ D "chrome_profile/Default/Code Cache/js/bdd95ba58086ddb3_0"
+ D "chrome_profile/Default/Code Cache/js/c0e48df503baaa85_0"
+ D "chrome_profile/Default/Code Cache/js/c10dbfb43e108afe_0"
+ D "chrome_profile/Default/Code Cache/js/c39015d7bfa3f860_0"
+ D "chrome_profile/Default/Code Cache/js/c6f740675b6c06a2_0"
+ D "chrome_profile/Default/Code Cache/js/c78c1aab131ed16b_0"
+ D "chrome_profile/Default/Code Cache/js/c7bd5866e51e8460_0"
+ D "chrome_profile/Default/Code Cache/js/c8fbeb6caf438686_0"
+ D "chrome_profile/Default/Code Cache/js/c970e58848088e76_0"
+ D "chrome_profile/Default/Code Cache/js/cb6a8e4c03f0a4f1_0"
+ D "chrome_profile/Default/Code Cache/js/cc91f1d4f84b8a62_0"
+ M "chrome_profile/Default/Code Cache/js/cd3992cea3e1ea68_0"
+ D "chrome_profile/Default/Code Cache/js/cf6418900b058d79_0"
+ D "chrome_profile/Default/Code Cache/js/d3941f8e89ea2eaa_0"
+ D "chrome_profile/Default/Code Cache/js/d3a18a10b4cf9fc8_0"
+ D "chrome_profile/Default/Code Cache/js/d3fb97cb9df5ac7c_0"
+ D "chrome_profile/Default/Code Cache/js/d436eaee574b036d_0"
+ D "chrome_profile/Default/Code Cache/js/d761771a55ad0906_0"
+ D "chrome_profile/Default/Code Cache/js/d7f112482f41a02e_0"
+ D "chrome_profile/Default/Code Cache/js/d98ef2efe1f75702_0"
+ D "chrome_profile/Default/Code Cache/js/dade46ee37ace87a_0"
+ D "chrome_profile/Default/Code Cache/js/dee90c4c39006c7a_0"
+ D "chrome_profile/Default/Code Cache/js/e0a78275448df9bf_0"
+ D "chrome_profile/Default/Code Cache/js/e13e060c60772c7e_0"
+ D "chrome_profile/Default/Code Cache/js/e141031f50ab3d08_0"
+ D "chrome_profile/Default/Code Cache/js/e155b9fb73762052_0"
+ D "chrome_profile/Default/Code Cache/js/e386f2ea862cfa7e_0"
+ D "chrome_profile/Default/Code Cache/js/e499199336ff3aa3_0"
+ D "chrome_profile/Default/Code Cache/js/e4b0d86c1cf3cab1_0"
+ D "chrome_profile/Default/Code Cache/js/e4b487720c7a3df4_0"
+ D "chrome_profile/Default/Code Cache/js/ebfe1857622eb9e6_0"
+ D "chrome_profile/Default/Code Cache/js/ecedabcbe14f80da_0"
+ D "chrome_profile/Default/Code Cache/js/ef10f8ea6a7097fb_0"
+ M "chrome_profile/Default/Code Cache/js/ef3e93800fafbe8c_0"
+ D "chrome_profile/Default/Code Cache/js/f1d31ebd2e1e3b1d_0"
+ D "chrome_profile/Default/Code Cache/js/f3e5ed0675754e4a_0"
+ D "chrome_profile/Default/Code Cache/js/f4709d7f2e22cf2d_0"
+ D "chrome_profile/Default/Code Cache/js/f4828ff1db9c676d_0"
+ D "chrome_profile/Default/Code Cache/js/f52d7f67c2dd47e2_0"
+ D "chrome_profile/Default/Code Cache/js/f819a7e3f7e6ba1d_0"
+ D "chrome_profile/Default/Code Cache/js/f928f4637d0ff37b_0"
+ D "chrome_profile/Default/Code Cache/js/f9703545c298cab0_0"
+ M "chrome_profile/Default/Code Cache/js/index-dir/the-real-index"
+ D "chrome_profile/Default/Code Cache/wasm/1317fd6bd07bb7b7_0"
+ D "chrome_profile/Default/Code Cache/wasm/3791ea6e3ef9112b_0"
+ D "chrome_profile/Default/Code Cache/wasm/93db4f6d3b7ecd09_0"
+ M "chrome_profile/Default/Code Cache/wasm/cff64d7fb1219330_0"
+ D "chrome_profile/Default/Code Cache/wasm/d3c2b6619e46174c_0"
+ M "chrome_profile/Default/Code Cache/wasm/index-dir/the-real-index"
+ M chrome_profile/Default/DIPS
+ M chrome_profile/Default/DawnGraphiteCache/data_1
+ M chrome_profile/Default/DawnGraphiteCache/index
+ M chrome_profile/Default/DawnWebGPUCache/data_1
+ M chrome_profile/Default/DawnWebGPUCache/index
+ M "chrome_profile/Default/Extension Rules/LOG"
+ M "chrome_profile/Default/Extension Scripts/LOG"
+ M "chrome_profile/Default/Extension State/LOG"
+ M "chrome_profile/Default/Extension State/LOG.old"
+ M chrome_profile/Default/Favicons
+ M "chrome_profile/Default/GCM Store/000003.log"
+ M "chrome_profile/Default/GCM Store/LOG"
+ M "chrome_profile/Default/GCM Store/LOG.old"
+ M chrome_profile/Default/GPUCache/data_0
+ M chrome_profile/Default/GPUCache/data_1
+ M chrome_profile/Default/GPUCache/data_2
+ M chrome_profile/Default/GPUCache/index
+ M chrome_profile/Default/History
+ M chrome_profile/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/CURRENT
+ M chrome_profile/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/LOG
+ M chrome_profile/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/LOG.old
+ D chrome_profile/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+ M "chrome_profile/Default/Local Storage/leveldb/000005.ldb"
+ M "chrome_profile/Default/Local Storage/leveldb/LOG"
+ M "chrome_profile/Default/Local Storage/leveldb/LOG.old"
+ M "chrome_profile/Default/Local Storage/leveldb/MANIFEST-000001"
+ M "chrome_profile/Default/Network Action Predictor"
+ M chrome_profile/Default/Network/Cookies
+ M "chrome_profile/Default/Network/Network Persistent State"
+ M "chrome_profile/Default/Network/Reporting and NEL"
+ M chrome_profile/Default/Network/TransportSecurity
+ M chrome_profile/Default/Preferences
+ M "chrome_profile/Default/Secure Preferences"
+ M "chrome_profile/Default/Service Worker/CacheStorage/0bf6ab7f94a21cdc9c1649f884333ec20f40a544/index.txt"
+ M "chrome_profile/Default/Service Worker/Database/000003.log"
+ M "chrome_profile/Default/Service Worker/Database/LOG"
+ M "chrome_profile/Default/Service Worker/Database/LOG.old"
+ M "chrome_profile/Default/Service Worker/ScriptCache/index-dir/the-real-index"
+ M "chrome_profile/Default/Session Storage/000003.log"
+ M "chrome_profile/Default/Session Storage/LOG"
+ M "chrome_profile/Default/Session Storage/LOG.old"
+ M "chrome_profile/Default/Shared Dictionary/cache/index-dir/the-real-index"
+ M chrome_profile/Default/Shortcuts
+ M "chrome_profile/Default/Site Characteristics Database/000003.log"
+ M "chrome_profile/Default/Site Characteristics Database/LOG"
+ M "chrome_profile/Default/Site Characteristics Database/LOG.old"
+ M "chrome_profile/Default/Sync Data/LevelDB/LOG"
+ M "chrome_profile/Default/Sync Data/LevelDB/LOG.old"
+ M "chrome_profile/Default/Top Sites"
+ M "chrome_profile/Default/Web Data"
+ M chrome_profile/Default/WebStorage/QuotaManager
+ M chrome_profile/Default/shared_proto_db/LOG
+ M chrome_profile/Default/shared_proto_db/LOG.old
+ M chrome_profile/Default/shared_proto_db/MANIFEST-000001
+ M chrome_profile/Default/shared_proto_db/metadata/000003.log
+ M chrome_profile/Default/shared_proto_db/metadata/LOG
+ M chrome_profile/Default/shared_proto_db/metadata/LOG.old
+ M chrome_profile/DevToolsActivePort
+ M chrome_profile/GrShaderCache/data_0
+ M chrome_profile/GrShaderCache/data_1
+ M chrome_profile/GrShaderCache/data_3
+ M chrome_profile/GrShaderCache/f_000001
+ M chrome_profile/GrShaderCache/f_000002
+ M chrome_profile/GrShaderCache/f_000003
+ M chrome_profile/GrShaderCache/f_000004
+ M chrome_profile/GrShaderCache/f_000005
+ M chrome_profile/GrShaderCache/f_000006
+ M chrome_profile/GrShaderCache/f_000007
+ M chrome_profile/GrShaderCache/f_000008
+ M chrome_profile/GrShaderCache/f_000009
+ M chrome_profile/GrShaderCache/f_00000a
+ M chrome_profile/GrShaderCache/index
+ M chrome_profile/GraphiteDawnCache/data_1
+ M chrome_profile/GraphiteDawnCache/index
+ M "chrome_profile/Last Version"
+ M "chrome_profile/Local State"
+ M chrome_profile/ShaderCache/data_1
+ M chrome_profile/ShaderCache/index
+ D "chrome_profile/Subresource Filter/Indexed Rules/37/9.68.0/Ruleset Data"
+ D "chrome_profile/Subresource Filter/Unindexed Rules/9.68.0/Filtering Rules"
+ D "chrome_profile/Subresource Filter/Unindexed Rules/9.68.0/LICENSE.txt"
+ D "chrome_profile/Subresource Filter/Unindexed Rules/9.68.0/_metadata/verified_contents.json"
+ D "chrome_profile/Subresource Filter/Unindexed Rules/9.68.0/manifest.json"
+ M chrome_profile/Variations
+ D chrome_profile/component_crx_cache/c1e517c38fa346ac30e13d8f2369620749c4bc6b145a914e0fab85b33755f308
+ D chrome_profile/component_crx_cache/f8929f38e4311c5717f1a0d4a0bc4fb0277329557a1a5aecb93317808669ba4f
+ M chrome_profile/component_crx_cache/metadata.json
+ M chrome_profile/first_party_sets.db
+ D chrome_profile/optimization_guide_model_store/13/E6DC4029A1E4B4C1/88CEFBD8FB405EB4/model-info.pb
+ D chrome_profile/optimization_guide_model_store/13/E6DC4029A1E4B4C1/88CEFBD8FB405EB4/model.tflite
+ D chrome_profile/optimization_guide_model_store/15/E6DC4029A1E4B4C1/EAACC53F2053DD27/VERSION.txt
+ D chrome_profile/optimization_guide_model_store/15/E6DC4029A1E4B4C1/EAACC53F2053DD27/model-info.pb
+ D chrome_profile/optimization_guide_model_store/15/E6DC4029A1E4B4C1/EAACC53F2053DD27/model.tflite
+ D chrome_profile/optimization_guide_model_store/15/E6DC4029A1E4B4C1/EAACC53F2053DD27/override_list.pb.gz
+ D chrome_profile/optimization_guide_model_store/2/E6DC4029A1E4B4C1/9AC7410A3A1EEF13/model-info.pb
+ D chrome_profile/optimization_guide_model_store/2/E6DC4029A1E4B4C1/9AC7410A3A1EEF13/model.tflite
+ D chrome_profile/optimization_guide_model_store/24/E6DC4029A1E4B4C1/02B3F8CA0576CA85/enus_denylist_encoded_241007.txt
+ D chrome_profile/optimization_guide_model_store/24/E6DC4029A1E4B4C1/02B3F8CA0576CA85/model-info.pb
+ D chrome_profile/optimization_guide_model_store/24/E6DC4029A1E4B4C1/02B3F8CA0576CA85/model.tflite
+ D chrome_profile/optimization_guide_model_store/24/E6DC4029A1E4B4C1/02B3F8CA0576CA85/vocab_en-us.txt
+ D chrome_profile/optimization_guide_model_store/26/E6DC4029A1E4B4C1/4C0DB7366CD08EF3/model-info.pb
+ D chrome_profile/optimization_guide_model_store/26/E6DC4029A1E4B4C1/4C0DB7366CD08EF3/model.tflite
+ D chrome_profile/optimization_guide_model_store/43/E6DC4029A1E4B4C1/D15A2A0DD12A41A4/model-info.pb
+ D chrome_profile/optimization_guide_model_store/43/E6DC4029A1E4B4C1/D15A2A0DD12A41A4/model.tflite
+ D chrome_profile/optimization_guide_model_store/43/E6DC4029A1E4B4C1/D15A2A0DD12A41A4/sentencepiece.model
+ D chrome_profile/optimization_guide_model_store/45/E6DC4029A1E4B4C1/0E141D24F1F66D39/model-info.pb
+ D chrome_profile/optimization_guide_model_store/45/E6DC4029A1E4B4C1/0E141D24F1F66D39/model.tflite
+ M chrome_profile/segmentation_platform/ukm_db
+ M gui/__pycache__/app.cpython-311.pyc
+ M gui/app.py
+ M main.py
+ M utils/__pycache__/delays.cpython-311.pyc
+ M utils/delays.py
+?? git_output.txt
+?? list2.xlsx
+?? save.py
+---
+automation/__pycache__/browser.cpython-311.pyc
+automation/__pycache__/campaign_runner.cpython-311.pyc
+automation/__pycache__/whatsapp.cpython-311.pyc
+chrome_profile/Default/Extension Rules/000003.log
+chrome_profile/Default/Extension Scripts/000003.log
+chrome_profile/Default/Extension State/000003.log
+chrome_profile/Default/GCM Store/000003.log
+chrome_profile/Default/Service Worker/Database/000003.log
+chrome_profile/Default/Session Storage/000003.log
+chrome_profile/Default/shared_proto_db/metadata/000003.log
+chrome_profile/Default/Site Characteristics Database/000003.log
+chrome_profile/Default/Sync Data/LevelDB/000003.log
+gui/__pycache__/app.cpython-311.pyc
+gui/__pycache__/theme.cpython-311.pyc
+gui/__pycache__/widgets.cpython-311.pyc
+logs/log_290526_003420.csv
+logs/log_290526_004847.csv
+logs/log_290526_005304.csv
+logs/log_290526_010004.csv
+logs/log_290526_010042.csv
+logs/log_290526_010345.csv
+logs/log_290526_010746.csv
+logs/log_290526_011140.csv
+logs/log_290526_011243.csv
+logs/log_290526_012819.csv
+logs/log_290526_013959.csv
+logs/log_290526_014026.csv
+logs/log_290526_015556.csv
+logs/log_290526_020811.csv
+logs/log_290526_021259.csv
+logs/log_290526_021602.csv
+logs/log_290526_022614.csv
+logs/log_290526_022751.csv
+logs/log_290526_022835.csv
+logs/log_290526_024107.csv
+logs/log_290526_025442.csv
+logs/log_290526_031035.csv
+logs/log_290526_031752.csv
+logs/log_290526_032016.csv
+logs/log_290526_032123.csv
+logs/log_290526_032248.csv
+logs/log_290526_032359.csv
+logs/log_290526_032615.csv
+logs/log_290526_032630.csv
+logs/log_290526_033207.csv
+logs/log_290526_033234.csv
+logs/log_290526_033257.csv
+logs/log_290526_033741.csv
+logs/log_290526_034122.csv
+logs/log_290526_035337.csv
+logs/log_290526_035949.csv
+messaging/__pycache__/template_engine.cpython-311.pyc
+utils/__pycache__/delays.cpython-311.pyc
+utils/__pycache__/excel_reader.cpython-311.pyc
+utils/__pycache__/logger.cpython-311.pyc
+utils/__pycache__/runtime_state.cpython-311.pyc
